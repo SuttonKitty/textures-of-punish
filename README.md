@@ -1,2 +1,2 @@
-# textures-of-punish
-What Punish by Ethel Cain feels like.
+# photo-final
+have you been punished?
